@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="20dp"
+    android:background="#F5F5F5">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Отправка email"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:textColor="#333333"
+        android:gravity="center"
+        android:layout_marginBottom="30dp"/>
+
+    <!-- Поле для получателя -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Кому:"
+        android:textSize="16sp"
+        android:textColor="#666666"
+        android:layout_marginBottom="5dp"/>
+
+    <EditText
+        android:id="@+id/etEmailTo"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="example@gmail.com"
+        android:inputType="textEmailAddress"
+        android:padding="15dp"
+
+        android:layout_marginBottom="20dp"/>
+
+    <!-- Поле для темы -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Тема:"
+        android:textSize="16sp"
+        android:textColor="#666666"
+        android:layout_marginBottom="5dp"/>
+
+    <EditText
+        android:id="@+id/etEmailSubject"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Тема письма"
+        android:padding="15dp"
+
+        android:layout_marginBottom="20dp"/>
+
+    <!-- Поле для текста письма -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Сообщение:"
+        android:textSize="16sp"
+        android:textColor="#666666"
+        android:layout_marginBottom="5dp"/>
+
+    <EditText
+        android:id="@+id/etEmailBody"
+        android:layout_width="match_parent"
+        android:layout_height="150dp"
+        android:hint="Текст письма..."
+        android:gravity="top"
+        android:inputType="textMultiLine"
+        android:padding="15dp"
+        android:layout_marginBottom="30dp"/>
+
+    <!-- Кнопки -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center">
+
+        <Button
+            android:id="@+id/btnClear"
+            android:layout_width="0dp"
+            android:layout_height="60dp"
+            android:layout_weight="1"
+            android:text="Очистить"
+            android:textSize="16sp"
+            android:backgroundTint="#F44336"
+            android:layout_marginEnd="10dp"/>
+
+        <Button
+            android:id="@+id/btnSend"
+            android:layout_width="0dp"
+            android:layout_height="60dp"
+            android:layout_weight="1"
+            android:text="Отправить"
+            android:textSize="16sp"
+            android:backgroundTint="#4CAF50"
+            android:layout_marginStart="10dp"/>
+
+    </LinearLayout>
+
+</LinearLayout>
