@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="20dp"
+    android:background="#F5F5F5">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Проверка интернет-соединения"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:textColor="#333333"
+        android:layout_marginBottom="40dp"/>
+
+    <!-- Кнопка-изображение в центре экрана -->
+    <ImageButton
+        android:id="@+id/btnCheckInternet"
+        android:layout_width="250dp"
+        android:layout_height="250dp"
+        android:background="@drawable/button_background"
+        android:scaleType="centerInside"
+        android:padding="20dp"
+        android:layout_marginBottom="30dp"
+        android:src="@drawable/door"/>
+
+    <TextView
+        android:id="@+id/tvStatus"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Нажмите на кнопку для проверки"
+        android:textSize="18sp"
+        android:textColor="#666666"
+        android:textStyle="italic"
+        android:gravity="center"/>
+
+</LinearLayout>
