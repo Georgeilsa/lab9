@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="30dp"
+    android:background="#F5F5F5">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Выберите номер для звонка"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:textColor="#333333"
+        android:layout_marginBottom="40dp"/>
+
+    <Button
+        android:id="@+id/btnPhone1"
+        android:layout_width="match_parent"
+        android:layout_height="70dp"
+        android:text="+7 (926) 888-88-88"
+        android:textSize="18sp"
+        android:backgroundTint="#2196F3"
+        android:layout_marginBottom="20dp"/>
+
+    <Button
+        android:id="@+id/btnPhone2"
+        android:layout_width="match_parent"
+        android:layout_height="70dp"
+        android:text="+7 (495) 123-45-67"
+        android:textSize="18sp"
+        android:backgroundTint="#4CAF50"
+        android:layout_marginBottom="20dp"/>
+
+    <Button
+        android:id="@+id/btnPhone3"
+        android:layout_width="match_parent"
+        android:layout_height="70dp"
+        android:text="8 (800) 555-35-35"
+        android:textSize="18sp"
+        android:backgroundTint="#FF9800"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Нажмите на номер для звонка"
+        android:textSize="14sp"
+        android:textColor="#999999"
+        android:layout_marginTop="40dp"/>
+
+</LinearLayout>
